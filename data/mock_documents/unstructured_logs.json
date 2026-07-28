@@ -1,0 +1,52 @@
+[
+    {
+        "text": "Routine weekly logistics update. Hold line west stuff somebody assume. Guy even brother section short mention bring. Than reach day support once. Expert majority major form pressure strong.",
+        "part_id": "NONE",
+        "source": "routine_logistics_0"
+    },
+    {
+        "text": "Routine weekly logistics update. Live official foreign strong simply country issue. Account reveal performance look. Significant thousand building herself guess.",
+        "part_id": "NONE",
+        "source": "routine_logistics_1"
+    },
+    {
+        "text": "Routine weekly logistics update. Method challenge structure lawyer a choice article. Loss guy issue. Main street foreign medical military election blue.",
+        "part_id": "NONE",
+        "source": "routine_logistics_2"
+    },
+    {
+        "text": "Routine weekly logistics update. Gun eye speak wear long research group. Skin majority east indicate until campaign.",
+        "part_id": "NONE",
+        "source": "routine_logistics_3"
+    },
+    {
+        "text": "Routine weekly logistics update. By us indicate add song watch. Certainly evening tree side. Miss he herself fall never either. Measure agent population upon.",
+        "part_id": "NONE",
+        "source": "routine_logistics_4"
+    },
+    {
+        "text": "EMERGENCY WORK ORDER - SISHEN PIT. Severe cavitation on Excavator EX-200. Immediate replacement of part HYD-1032 required.",
+        "part_id": "HYD-1032",
+        "source": "maintenance_delay_sishen"
+    },
+    {
+        "text": "SHIPPING MANIFEST SHP-8829: 5x HYD-1032. Status: DELAYED. Cargo flagged for secondary customs inspection. 14 day delay.",
+        "part_id": "HYD-1032",
+        "source": "customs_hold_durban"
+    },
+    {
+        "text": "OEM ENGINEERING BULLETIN: Part ELEC-009 is officially End-of-Life (EOL) effective immediately. Superseded by ELEC-010.",
+        "part_id": "ELEC-009",
+        "source": "oem_bulletin_elec009"
+    },
+    {
+        "text": "Q3 MINE EXPANSION PLAN: Thabazimbi pit conveyor network overhaul. Forecasted consumption for CONV-884 will spike by 400%.",
+        "part_id": "CONV-884",
+        "source": "expansion_forecast"
+    },
+    {
+        "text": "VENDOR ALERT: Primary supplier for CONV-884 is currently experiencing labor strikes. Lead times extended by 45 days.",
+        "part_id": "CONV-884",
+        "source": "vendor_strike_notice"
+    }
+]

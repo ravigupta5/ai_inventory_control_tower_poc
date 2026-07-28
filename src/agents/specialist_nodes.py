@@ -23,7 +23,9 @@ llm = ChatOpenAI(model="gpt-4o-mini", temperature=0)
 demand_agent = create_react_agent(llm, tools=[scan_unstructured_logs])
 lead_time_agent = create_react_agent(llm, tools=[scan_unstructured_logs])
 replenishment_agent = create_react_agent(llm, tools=[check_inventory_level])
-forecast_agent = create_react_agent(llm, tools=[run_demand_projection])
+# forecast_agent = create_react_agent(llm, tools=[run_demand_projection])
+# Update this line:
+forecast_agent = create_react_agent(llm, tools=[run_demand_projection, scan_unstructured_logs])
 obsolescence_agent = create_react_agent(llm, tools=[check_obsolescence_status, scan_unstructured_logs])
 
 # 2. Inject the dynamic prompt directly inside the Node Wrappers
