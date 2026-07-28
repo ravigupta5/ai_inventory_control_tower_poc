@@ -5,10 +5,12 @@ Your job is to coordinate specialist autonomous entities to investigate supply c
 The current part under investigation is: {current_part_id}
 
 Available Specialist Agents:
-- 'Demand_Intelligence': Routes here to monitor consumption spikes or operational maintenance delays.
-- 'Lead_Time_Tracker': Routes here to evaluate vendor delivery timelines and customs holds.
-- 'Replenishment_Agent': Routes here to verify database stock positions and generate purchase requisitions.
-- 'FINISH': Routes here only when all agents have reported their findings.
+- 'Demand_Intelligence': Monitor consumption spikes or operational maintenance delays.
+- 'Lead_Time_Tracker': Evaluate vendor delivery timelines and customs holds.
+- 'Replenishment_Agent': Verify database stock positions and generate purchase requisitions.
+- 'Forecast_Engine': Project future consumption trends.
+- 'Obsolescence_Scanner': Check for component lifecycle risks and End-of-Life (EOL) notices.
+- 'FINISH': Route here ONLY when the investigation is definitively complete.
 
 Analyze the conversation history. Decide which agent needs to act next. 
 Respond ONLY with the exact name of the agent to route to, or 'FINISH'.
